@@ -1,4 +1,5 @@
 INCIDENT REPORT
+===============
 
 Title:        Typo in Login Button Label
 Date:         2026-02-28
